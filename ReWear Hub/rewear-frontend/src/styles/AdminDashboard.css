@@ -1,0 +1,83 @@
+/* src/pages/AdminDashboard.css */
+
+.admin-dashboard {
+  padding: 40px 5%;
+  min-height: 100vh;
+  /* background-color removed to use main app background */
+}
+
+.admin-dashboard h1 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.admin-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.admin-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.admin-card h2 {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+.admin-card p {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #007bff;
+  margin-top: 10px;
+}
+
+.admin-user-table {
+  overflow-x: auto;
+}
+
+.admin-user-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.admin-user-table th,
+.admin-user-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.admin-user-table th {
+  background: #f0f0f0;
+}
+
+.suspend-btn {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.suspend-btn:hover {
+  background-color: #d32f2f;
+}
+
+.disabled-btn {
+  color: #888;
+  font-style: italic;
+}

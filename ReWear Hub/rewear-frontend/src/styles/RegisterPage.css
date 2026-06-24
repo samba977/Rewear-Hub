@@ -1,0 +1,24 @@
+/* src/styles/RegisterPage.css */
+/* Small additions that reuse your existing AuthPage.css base */
+
+.link-btn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px;
+  background: transparent;
+  border: 1px dashed #2300a2;
+  color: #2300a2;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+}
+.link-btn:hover {
+  background: #f0efff;
+  color: #16007a;
+}
+
+/* success state color for shared .auth-message */
+.auth-message.success {
+  color: #0e9f6e;
+}

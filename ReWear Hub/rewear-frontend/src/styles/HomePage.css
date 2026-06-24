@@ -1,0 +1,187 @@
+.home-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  padding: 2rem 0;
+}
+
+/* === Hero Section === */
+.hero-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem 2rem;
+  background: linear-gradient(to right, #deb496 30%, transparent 100%);
+  border-top-left-radius: 100px;
+  border-bottom-left-radius: 100px;
+  margin: 0 1rem;
+
+  opacity: 0;
+  transform: translateX(100px);
+  animation: heroContainerIn 0.7s ease-out forwards;
+}
+
+@keyframes heroContainerIn {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 500px;
+
+  opacity: 0;
+  transform: translateX(100px);
+  animation: heroTextIn 0.8s ease-out forwards;
+  animation-delay: 0.7s;
+}
+
+@keyframes heroTextIn {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  color: #222;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.shop-btn {
+  padding: 0.8rem 2rem;
+  background-color: #f50057;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.shop-btn:hover {
+  background-color: #2300a2;
+}
+
+/* === Hero Image === */
+.hero-img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+  opacity: 0;
+  transform: translateX(100px);
+  animation: heroImgIn 0.8s ease-out forwards;
+  animation-delay: 1.5s;
+}
+
+@keyframes heroImgIn {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* === Features Section === */
+.features-section {
+  padding: 4rem 2rem;
+  text-align: center;
+  background: transparent;
+}
+
+.features-section h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.feature-card {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.05);
+  max-width: 300px;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* === Browse Products Section === */
+.browse-products-section {
+  padding: 4rem 2rem;
+  text-align: center;
+  background: transparent;
+}
+
+.product-preview {
+  position: relative;
+  display: inline-block;
+  margin-top: 2rem;
+}
+
+.product-preview img {
+  max-width: 600px;
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.browse-btn {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.8rem 1.6rem;
+  background-color: #f50057;
+  color: white;
+  border: none;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.browse-btn:hover {
+  background-color: #2300a2;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .hero-section {
+    flex-direction: column-reverse;
+    text-align: center;
+    border-radius: 60px;
+  }
+
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .features {
+    flex-direction: column;
+  }
+
+  .feature-card {
+    margin: 0 auto;
+  }
+}

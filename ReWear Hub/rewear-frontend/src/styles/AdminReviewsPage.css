@@ -1,0 +1,56 @@
+/* src/styles/AdminReviewsPage.css */
+
+.admin-reviews-page {
+  padding: 40px 5%;
+  min-height: 100vh;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.admin-reviews-page h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2300a2;
+  font-weight: 700;
+  font-size: 2rem;
+}
+
+.review-table {
+  overflow-x: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+}
+
+.review-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.review-table th,
+.review-table td {
+  padding: 15px 20px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  color: #444;
+  font-size: 14px;
+}
+
+.review-table th {
+  background: #f00c09;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.review-table tbody tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.review-table tbody tr:hover {
+  background-color: #f3f6ff;
+  transition: background-color 0.25s ease;
+}

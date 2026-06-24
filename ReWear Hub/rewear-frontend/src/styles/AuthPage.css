@@ -1,0 +1,253 @@
+/* === CONTAINER === */
+.auth-container,
+.register-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  min-height: 100vh;
+  animation: fadeIn 1s ease-in;
+}
+
+/* === CARD FORM === */
+.auth-form,
+.register-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 460px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  animation: floatIn 0.7s ease;
+}
+
+/* === TITLES === */
+.auth-form h2,
+.register-card .header h2 {
+  margin-bottom: 25px;
+  font-size: 26px;
+  text-align: center;
+  color: #2300a2;
+}
+
+.register-card .sub {
+  text-align: center;
+  font-size: 14px;
+  color: #5b6b88;
+  margin-bottom: 20px;
+}
+
+/* === INPUTS === */
+.auth-form input,
+.register-card input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: border-color 0.3s ease, box-shadow 0.2s;
+}
+
+.auth-form input:focus,
+.register-card input:focus {
+  border-color: #2300a2;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(35, 0, 162, 0.2);
+}
+
+/* === PASSWORD FIELD === */
+.password-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.password-field input {
+  flex: 1;
+}
+
+.icon-btn {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #f8f9fc;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.icon-btn:hover {
+  background: #edf0fa;
+}
+
+/* === BUTTONS === */
+.auth-form button,
+.register-card button.primary {
+  width: 100%;
+  padding: 12px;
+  background-color: #2300a2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.1s;
+}
+
+.auth-form button:hover,
+.register-card button.primary:hover {
+  background-color: #320eb5;
+}
+
+.register-card button.primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button.link,
+button.inline {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: #2300a2;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button.link:disabled {
+  color: #888;
+  cursor: not-allowed;
+}
+
+/* === TEXT LINKS === */
+.auth-link,
+.alt {
+  text-align: center;
+  margin-top: 15px;
+  color: #2300a2;
+  font-size: 14px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.auth-link:hover,
+.alt button:hover {
+  color: #320eb5;
+  text-decoration: underline;
+}
+
+/* === MESSAGES === */
+.auth-message,
+.toast {
+  margin-bottom: 15px;
+  font-size: 14px;
+  text-align: center;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.auth-message.error,
+.toast.error {
+  color: #e11d48;
+  background: #fff1f2;
+  border: 1px solid #fecdd3;
+}
+
+.auth-message.success,
+.toast.success {
+  color: #0e9f6e;
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+}
+
+.auth-error,
+.err {
+  color: #e74c3c;
+  font-size: 0.85rem;
+  margin: -10px 0 10px;
+  display: block;
+}
+
+/* === OTP === */
+.row {
+  display: grid;
+  gap: 6px;
+}
+
+.otp-input {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.otp-input input {
+  width: 48px;
+  height: 52px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.otp-input input:focus {
+  border-color: #2300a2;
+  box-shadow: 0 0 0 3px rgba(35, 0, 162, 0.2);
+  outline: none;
+}
+
+/* === RESPONSIVE === */
+@media screen and (max-width: 600px) {
+  .auth-form,
+  .register-card {
+    padding: 20px;
+  }
+
+  .auth-form h2,
+  .register-card h2 {
+    font-size: 22px;
+  }
+
+  .auth-form input,
+  .auth-form button,
+  .register-card input,
+  .register-card button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .otp-input input {
+    width: 42px;
+    height: 46px;
+    font-size: 18px;
+  }
+}
+
+/* === ANIMATIONS === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    background-color: #fff;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes floatIn {
+  0% {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}

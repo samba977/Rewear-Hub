@@ -1,0 +1,189 @@
+/* rewear-frontend/src/styles/EsewaPaymentPage.css */
+.esewa-pay-page {
+  min-height: 100vh;
+  background: #f7f8fb;
+  padding: clamp(16px, 2vw, 32px) 12px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #111827;
+}
+
+.esewa-card {
+  width: 100%;
+  max-width: 980px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 12px 28px rgba(16, 24, 40, 0.08);
+  overflow: hidden;
+}
+
+.esewa-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 22px;
+  border-bottom: 1px solid #eef2f7;
+  background: #fafcff;
+}
+
+.esewa-head .brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.esewa-head .brand img {
+  height: 24px;
+  width: auto;
+}
+
+.esewa-head .order-amount {
+  font-size: 15px;
+  color: #374151;
+}
+.esewa-head .order-amount strong {
+  font-size: 20px;
+  color: #0ea44b;
+}
+
+.steps {
+  display: flex;
+  gap: 8px;
+  padding: 12px 22px;
+  border-bottom: 1px solid #f1f5f9;
+  background: #fff;
+}
+.step {
+  font-size: 12px;
+  color: #64748b;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #f8fafc;
+}
+.step.active {
+  background: #ecfdf5;
+  color: #047857;
+  font-weight: 600;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 22px;
+  padding: 22px;
+}
+@media (max-width: 900px) {
+  .summary { grid-template-columns: 1fr; }
+}
+
+.summary-left h3,
+.summary-right h3 {
+  font-size: clamp(16px, 1.8vw, 18px);
+  margin: 0 0 12px 0;
+  color: #111827;
+}
+
+.method-tile {
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+}
+
+.method-tile .m-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.method-tile .m-left img {
+  height: 36px;
+  width: 36px;
+  object-fit: contain;
+}
+.m-title { font-weight: 700; color: #111827; }
+.m-sub { font-size: 12px; color: #6b7280; }
+
+.m-right .badge {
+  font-size: 11px;
+  color: #065f46;
+  background: #d1fae5;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-weight: 600;
+}
+
+.secure-note {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #475569;
+  background: #f8fafc;
+  border: 1px dashed #e2e8f0;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+
+.summary-right {
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 14px;
+  height: fit-content;
+  background: #ffffff;
+}
+
+.summary-right .row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #374151;
+  border-bottom: 1px dashed #eef2f7;
+}
+.summary-right .row:last-child { border-bottom: 0; }
+.summary-right .row.total {
+  font-weight: 800;
+  color: #111827;
+  font-size: 16px;
+  padding-top: 12px;
+}
+
+.pay-btn {
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px 14px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #22c55e, #16a34a);
+  color: #ffffff;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.05s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+  box-shadow: 0 8px 16px rgba(34, 197, 94, 0.25);
+}
+.pay-btn:disabled { opacity: 0.7; cursor: not-allowed; }
+.pay-btn:hover:not(:disabled) { transform: translateY(-1px); }
+.pay-btn:active:not(:disabled) { transform: translateY(0); }
+
+.helper {
+  font-size: 12px;
+  color: #64748b;
+  text-align: center;
+  margin-top: 8px;
+}
+
+.state {
+  margin: 18px 22px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+.state.info { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; }
+.state.error { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+
+.hidden-form { display: none; }

@@ -1,0 +1,258 @@
+.view-profile-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.seller-profile-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.profile-info h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #2300a2;
+}
+
+.profile-info p {
+  margin: 4px 0;
+  font-size: 15px;
+  color: #333;
+}
+
+.report-btn {
+  background: #2300a2;
+  color: #fff;
+  padding: 8px 16px;
+  border: none;
+  font-weight: 600;
+  border-radius: 8px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-size: 14px;
+}
+
+.report-btn:hover {
+  background: #c62828;
+}
+
+.report-msg {
+  margin-top: 10px;
+  font-size: 14px;
+  color: green;
+}
+
+/* Report Box (Popup) */
+.report-box {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  z-index: 9999;
+  width: 90%;
+  max-width: 400px;
+}
+
+.report-box textarea {
+  width: 100%;
+  height: 100px;
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: none;
+  margin-bottom: 15px;
+}
+
+.submit-report-btn {
+  background-color: #2300a2;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-right: 10px;
+  transition: 0.3s;
+}
+
+.submit-report-btn:hover {
+  background-color: #180074;
+}
+
+.cancel-report-btn {
+  background-color: #999;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cancel-report-btn:hover {
+  background-color: #666;
+}
+
+.section-title {
+  margin: 20px 0 10px;
+  font-size: 20px;
+  color: #444;
+  border-bottom: 2px solid #f00c09;
+  display: inline-block;
+  padding-bottom: 6px;
+}
+
+.seller-product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.seller-product-card {
+  background: #fafafa;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.seller-product-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.seller-product-card h4 {
+  margin: 5px 0;
+  font-size: 16px;
+  color: #2300a2;
+}
+
+.seller-product-card p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+  color: #444;
+}
+
+.seller-product-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.no-products-msg {
+  color: #777;
+  margin-top: 10px;
+}
+
+.view-profile-loading {
+  text-align: center;
+  padding: 60px;
+  font-size: 18px;
+  color: #666;
+}
+
+/* === Rating Section === */
+.rate-seller-box {
+  margin-top: 40px;
+  text-align: center;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.07);
+}
+
+.rate-seller-box h3 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.stars {
+  font-size: 2rem;
+  color: #ccc;
+  margin-bottom: 12px;
+}
+
+.star {
+  cursor: pointer;
+  transition: color 0.2s ease;
+  padding: 2px;
+}
+
+.star.filled {
+  color: #f39c12;
+}
+
+.rating-comment-box {
+  width: 100%;
+  height: 100px;
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: none;
+  margin-bottom: 15px;
+}
+
+.submit-rating-btn {
+  padding: 10px 20px;
+  font-weight: bold;
+  background: #2300a2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submit-rating-btn:hover {
+  background-color: #c62828;
+}
+
+.rating-msg {
+  margin-top: 10px;
+  font-size: 14px;
+  color: green;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .seller-profile-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .section-title {
+    font-size: 18px;
+  }
+
+  .seller-product-card img {
+    height: 140px;
+  }
+
+  .rate-seller-box {
+    padding: 20px;
+  }
+
+  .stars {
+    font-size: 1.6rem;
+  }
+}

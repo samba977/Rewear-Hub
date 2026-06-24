@@ -1,0 +1,155 @@
+/* src/styles/AdminProductsPage.css */
+
+.admin-products-page {
+  padding: 40px 5%;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.admin-products-page h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2300a2;
+  font-weight: 700;
+  font-size: 2rem;
+}
+
+.admin-message {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2300a2;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.product-table {
+  overflow-x: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+}
+
+.product-table table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 8px;
+  background: white;
+  border-radius: 10px;
+}
+
+.product-table th,
+.product-table td {
+  padding: 15px 20px;
+  text-align: left;
+  vertical-align: middle;
+  color: #444;
+  font-size: 14px;
+}
+
+.product-table th {
+  background: #f00c09;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.product-table tbody tr {
+  background: #f9f9f9;
+  border-radius: 10px;
+  transition: background-color 0.25s ease;
+  cursor: default;
+}
+
+.product-table tbody tr:hover {
+  background-color: #f3f6ff;
+}
+
+.delete-btn {
+  padding: 6px 14px;
+  background-color: #f00c09;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  user-select: none;
+}
+
+.delete-btn:hover {
+  background-color: #a80006;
+}
+
+@media (max-width: 768px) {
+  .product-table table,
+  .product-table thead,
+  .product-table tbody,
+  .product-table th,
+  .product-table td,
+  .product-table tr {
+    display: block;
+  }
+
+  .product-table thead tr {
+    position: absolute;
+    top: -9999px;
+    left: -9999px;
+  }
+
+  .product-table tr {
+    margin-bottom: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    background: white;
+    padding: 15px;
+  }
+
+  .product-table td {
+    border: none;
+    position: relative;
+    padding-left: 50%;
+    text-align: right;
+    font-size: 0.9rem;
+    color: #333;
+  }
+
+  .product-table td::before {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 45%;
+    padding-right: 10px;
+    white-space: nowrap;
+    font-weight: 700;
+    text-align: left;
+    color: #666;
+  }
+
+  .product-table td:nth-of-type(1)::before {
+    content: "Title";
+  }
+
+  .product-table td:nth-of-type(2)::before {
+    content: "Price";
+  }
+
+  .product-table td:nth-of-type(3)::before {
+    content: "Condition";
+  }
+
+  .product-table td:nth-of-type(4)::before {
+    content: "Category";
+  }
+
+  .product-table td:nth-of-type(5)::before {
+    content: "Status";
+  }
+
+  .product-table td:nth-of-type(6)::before {
+    content: "Action";
+  }
+}
